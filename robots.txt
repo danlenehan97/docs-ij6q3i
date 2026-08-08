@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://blog-vyn91h.cemara777lbp.lat/sitemap.xml
